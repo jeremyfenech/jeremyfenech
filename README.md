@@ -21,8 +21,7 @@
 <!--START_SECTION:waka-->
 
 ```txt
-Markdown   7 mins                █████████████▓░░░░░░░░░░░   54.44 %
-Other      6 mins                ███████████▒░░░░░░░░░░░░░   45.56 %
+No activity tracked
 ```
 
 <!--END_SECTION:waka-->
